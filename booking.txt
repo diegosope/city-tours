@@ -1,7 +1,7 @@
 City Tours: booking information
 
 Office
-  Phone: 555-0142
+  Phone: 555-0124
   Open: Monday to Saturday, 9 to 18
 
 How to book
